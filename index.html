@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Orbion Group — ভেটেরিনারি মেডিসিন</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Noto Sans Bengali from Google Fonts (fallback to system fonts if blocked) -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bangla:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="assets/logo.png" alt="Orbion Group logo" id="logo" onerror="this.style.display='none'">
+      <div>
+        <h1>Orbion Group</h1>
+        <p class="tagline">ভেটেরিনারি মেডিসিন কোম্পানি — পশু ও পাখি স্বাস্থ্য</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="btnImport">Import JSON</button>
+      <button id="btnExport">Export JSON</button>
+      <button id="btnReset">Reset</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="editor card">
+      <h2>নতুন প্রোডাক্ট যোগ করুন</h2>
+      <div class="field"><label>নাম / Title</label><input id="p_title" placeholder="প্রোডাক্ট নাম"></div>
+      <div class="field"><label>বর্ণনা / Description</label><textarea id="p_desc" rows="3" placeholder="বর্ণনা"></textarea></div>
+      <div class="field"><label>দাম / Price (৳)</label><input id="p_price" type="number" placeholder="0.00"></div>
+      <div class="field"><label>ক্যাটাগরি / Category</label><input id="p_cat" placeholder="গবাদি/পাখি/ইত্যাদি"></div>
+      <div class="field"><label>ছবি আপলোড (multiple allowed)</label><input id="p_images" type="file" accept="image/*" multiple></div>
+      <div class="row">
+        <button id="btnAdd" class="primary">Add Product</button>
+        <button id="btnUpdate" class="primary" style="display:none">Update Product</button>
+        <button id="btnClear">Clear Form</button>
+      </div>
+      <p class="muted">বাটন লেবেলগুলোতে কিছু ইংরেজি আছে: <strong>Edit</strong>, <strong>Delete</strong> — যাতে দ্রুত বোঝা যায়।</p>
+    </section>
+
+    <section class="card">
+      <h2>Products</h2>
+      <input id="search" placeholder="Search (খুঁজুন)">
+      <div id="products" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Orbion Group — All rights reserved.</p>
+  </footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
